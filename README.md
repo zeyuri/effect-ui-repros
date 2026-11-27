@@ -8,7 +8,7 @@ Run both calls on the buttons in the form. The two-argument call finds two butto
 
 [Open in StackBlitz](https://stackblitz.com/github/zeyuri/effect-ui-repros/tree/main/locator-inside-pipe) · [Fix branch](https://github.com/zeyuri/effect-ui/tree/fix/locator-inside-pipe)
 
-Deployed URL: `<to be filled after deploy>`
+Live: https://locator-inside-pipe.ze-c46.workers.dev
 
 ## BrowserRouter and a cleared fragment
 
@@ -16,7 +16,7 @@ Start at `/people/1#section` and follow the three steps. The router writes the c
 
 [Open in StackBlitz](https://stackblitz.com/github/zeyuri/effect-ui-repros/tree/main/router-cached-hash) · [Fix branch](https://github.com/zeyuri/effect-ui/tree/fix/router-cached-hash)
 
-Deployed URL: `<to be filled after deploy>`
+Live: https://router-cached-hash.ze-c46.workers.dev
 
 ## Run locally
 

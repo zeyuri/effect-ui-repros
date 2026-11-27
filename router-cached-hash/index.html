@@ -1,0 +1,9 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>BrowserRouter history</title><link rel="stylesheet" href="/style.css">
+<h1>BrowserRouter restores a cleared fragment</h1>
+<a id="start" href="/people/1#section">Start at /people/1#section</a>
+<p><button disabled id="clear">1. Clear the fragment with history.replaceState</button>
+<button disabled id="navigate">2. Navigate to / with the router</button>
+<button disabled id="back">3. history.back()</button></p>
+<section><article><h2>Observed history</h2><ol aria-live="polite" id="log"></ol></article>
+<article><h2>Expected history</h2><ol><li>Start at /people/1#section</li><li>Clear to /people/1</li><li>Save /people/1 and push /</li><li>Back to /people/1</li></ol></article></section>
+<script type="module" src="/main.ts"></script></html>

@@ -1,0 +1,7 @@
+body { font: 17px/1.55 system-ui, sans-serif; max-width: 68rem; margin: 5vh auto; padding: 1rem; color: #172833; background: #f5f8f8 }
+h1 { line-height: 1.2 }
+button { font: inherit; margin: .25rem; padding: .35rem .7rem }
+section { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,20rem),1fr)); gap: 1rem }
+article, form { background: white; padding: 1rem; border: 1px solid #bccbc9 }
+ol { padding-left: 1.5rem }
+mark { background: #ffdead }
